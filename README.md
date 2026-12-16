@@ -16,3 +16,4 @@ I'm a **Master of Science in Business Analytics** student at **Georgetown Univer
 | [**Traveler Segmentation**](https://github.com/DrTAF/travelbiz-traveler-segmentation) | What kinds of travelers appear in 5,455 users' review ratings, and what package fits each group? | PCA, k-means, silhouette and stability checks (Python) |
 | [**Taxi Cancellation Early Warning**](https://github.com/DrTAF/taxi-cancellation-knn) | Which bookings are likely to cancel, so ops can confirm them first? | KNN, MCAR missing-data test, recall-focused threshold tuning (Python) |
 | [**DC Airbnb Pricing**](https://github.com/DrTAF/dc-airbnb-pricing) | What drives nightly prices across DC neighborhoods? | Confidence intervals, t-tests, multiple regression (R, Quarto) |
+| [**Used Car Price Model**](https://github.com/DrTAF/corolla-price-regression) | Which features drive a used Toyota Corolla's resale price? | Multiple regression, VIF, Cook's distance, train/test comparison (Python) |

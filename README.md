@@ -37,7 +37,7 @@
   <img src="https://img.shields.io/badge/Quarto-39729E?style=flat-square&logo=quarto&logoColor=white" alt="Quarto" />
   <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
   <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/Bloomberg-000000?style=flat-square&logo=bloomberg&logoColor=white" alt="Bloomberg Terminal" />
+  <img src="https://img.shields.io/badge/Bloomberg-2800D7?style=flat-square&logo=bloomberg&logoColor=white" alt="Bloomberg Terminal" />
 </p>
 
 ### 🚀 Featured projects
@@ -50,14 +50,5 @@
   <a href="https://github.com/tariq-firozvi/dc-airbnb-pricing"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tariq-firozvi&repo=dc-airbnb-pricing&theme=tokyonight&hide_border=true&description_lines_count=2" alt="DC Airbnb pricing project" /></a>
   <a href="https://github.com/tariq-firozvi/corolla-price-regression"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tariq-firozvi&repo=corolla-price-regression&theme=tokyonight&hide_border=true&description_lines_count=2" alt="Corolla price regression project" /></a>
 </p>
-
-| Project | The question | Methods |
-|---|---|---|
-| 🧑‍💼 [Employee Attrition](https://github.com/tariq-firozvi/canterra-employee-attrition) | Who's likely to leave, and why? | Random forest, neural net, leakage fix, permutation importance |
-| ✈️ [9/11 Travel Forecasting](https://github.com/tariq-firozvi/sept11-travel-forecasting) | How much did 9/11 cut U.S. travel? | ARIMA vs. LSTM counterfactuals |
-| 🧭 [Traveler Segmentation](https://github.com/tariq-firozvi/travelbiz-traveler-segmentation) | What traveler types exist, and what should we sell them? | PCA, k-means, stability checks, UMAP |
-| 🚕 [Taxi Cancellations](https://github.com/tariq-firozvi/taxi-cancellation-knn) | Which bookings will cancel? | KNN, MCAR test, recall-tuned threshold |
-| 🏠 [DC Airbnb Pricing](https://github.com/tariq-firozvi/dc-airbnb-pricing) | What drives nightly prices in DC? | CIs, t-tests, regression in R/Quarto |
-| 🚗 [Used Car Pricing](https://github.com/tariq-firozvi/corolla-price-regression) | What sets a used Corolla's price? | OLS, VIF, Cook's distance |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:63666A,100:041E42&height=100&section=footer" width="100%" alt="footer" />

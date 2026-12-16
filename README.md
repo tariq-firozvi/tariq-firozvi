@@ -16,7 +16,7 @@
 
 ### 👋 About me
 
-- 🎓 **M.S. in Business Analytics**, Georgetown University (May 2027), and **Vice President** of the MSBA Class of 2027
+- 🎓 **M.S. in Business Analytics**, Georgetown University (May 2027), and **Class Representative** for the MSBA Class of 2027
 - 🎓 **B.S. in Business Information Technology**, minor in Finance, Virginia Tech
 - 💼 Merrill Lynch (Wealth Management) · AIG (Fixed Income Sales & Trading) · Aldrich Capital (Growth Equity)
 - 🔭 Looking for **2027 full-time roles** in analytics, operations, strategy and deployment
